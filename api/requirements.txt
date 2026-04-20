@@ -1,0 +1,6 @@
+fastapi[all]
+pandas
+scikit-learn
+joblib
+xgboost
+uvicorn
